@@ -9,7 +9,7 @@ Draft modules include:
 
 | # | Module | Description |
 |---|--------|-------------|
-| 1 | [Why Reproducibility?](modules/why-reproducibility/) | What are the benefits of reproducible research and publishing?
+| 1 | [Why Reproducibility?](modules/why-reproducibility/) | The benefits of reproducible research and publishing |
 | 2 | [Organizing a Reproducible Project](modules/project-organization/) | Directory structure, file naming, documentation, and command-line basics |
 | 3 | [Version Control with Git and GitHub](modules/git-github/) | Tracking changes, collaborating, and working in the open |
 | 4 | [Managing Software with Containers](modules/containers/) | Using and building Singularity images to handle software dependencies |
@@ -19,7 +19,7 @@ Draft modules include:
 
 ## Contributing and Feedback
 
-Feedback on this material is requested and welcome. Please open an issue or submit a pull request.
+Feedback on this material is requested and welcome. Please open [an issue](./issues) or submit a pull request.
 
 ## License
 
