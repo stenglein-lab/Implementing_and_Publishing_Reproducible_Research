@@ -19,7 +19,7 @@ Draft modules include:
 
 ## Contributing and Feedback
 
-Feedback on this material is requested and welcome. Please open [an issue](./issues) or submit a pull request.
+Feedback on this material is requested and welcome. Please open [an issue](../../issues) or submit a pull request.
 
 ## License
 
